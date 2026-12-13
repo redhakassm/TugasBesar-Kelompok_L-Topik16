@@ -1,9 +1,11 @@
 #include "../../Header/Destinasi.h"
 
+//Redha Kaseem 
 void createListChild(ListChild &L) {
     L.first = NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrChild createElementChild(InfotypeChild x) {
     adrChild C = new NodeChild;
     C->info = x;
@@ -11,6 +13,7 @@ adrChild createElementChild(InfotypeChild x) {
     return C;
 }
 
+//Redha Kaseem
 void insertFirstChild(ListChild &L, adrChild C) {
     if (L.first == NULL) {
         L.first = C;
@@ -20,6 +23,7 @@ void insertFirstChild(ListChild &L, adrChild C) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void insertLastChild(ListChild &L, adrChild C) {
     if (L.first == NULL) {
         L.first = C;
@@ -32,6 +36,7 @@ void insertLastChild(ListChild &L, adrChild C) {
     }
 }
 
+//Redha Kaseem
 void insertAfterChild(ListChild &L, adrChild Prec, adrChild C) {
     if (Prec != NULL) {
         C->next = Prec->next;
@@ -39,6 +44,7 @@ void insertAfterChild(ListChild &L, adrChild Prec, adrChild C) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteFirstChild(ListChild &L, adrChild &C) {
     if (L.first != NULL) {
         C = L.first;
@@ -49,6 +55,7 @@ void deleteFirstChild(ListChild &L, adrChild &C) {
     }
 }
 
+//Redha Kaseem
 void deleteLastChild(ListChild &L, adrChild &C) {
     if (L.first == NULL) {
         C = NULL;
@@ -65,6 +72,7 @@ void deleteLastChild(ListChild &L, adrChild &C) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteAfterChild(ListChild &L, adrChild Prec, adrChild &C) {
     if (Prec != NULL && Prec->next != NULL) {
         C = Prec->next;
@@ -75,6 +83,7 @@ void deleteAfterChild(ListChild &L, adrChild Prec, adrChild &C) {
     }
 }
 
+//Redha Kaseem
 adrChild searchChild(ListChild L, string id_destinasi) {
     adrChild C = L.first;
     while (C != NULL) {
@@ -86,6 +95,7 @@ adrChild searchChild(ListChild L, string id_destinasi) {
     return NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void printListChild(ListChild L) {
     adrChild C = L.first;
     cout << "=== DAFTAR DESTINASI (CHILD) ===" << endl;
