@@ -1,5 +1,6 @@
 #include "../Header/bonus.h"
 
+//Redha Kaseem
 void tampilkanPaketPesertaTerbanyak(adrBST rootBST) {
     if (rootBST == NULL) {
         cout << "Belum ada pendaftaran di BST." << endl;
@@ -13,6 +14,7 @@ void tampilkanPaketPesertaTerbanyak(adrBST rootBST) {
     cout << "Total Biaya    : Rp " << maxNode->info.total_biaya << endl;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void tampilkanPenyelenggaraTermurah(ListParent LP, string idDestinasi) {
     adrParent P = LP.first;
     adrParent bestP = NULL;
@@ -44,6 +46,7 @@ void tampilkanPenyelenggaraTermurah(ListParent LP, string idDestinasi) {
     }
 }
 
+//Redha Kaseem
 void searchRiwayatHelper(adrBST root, string namaPeserta, bool &found) {
     if (root != NULL) {
         searchRiwayatHelper(root->left, namaPeserta, found);
