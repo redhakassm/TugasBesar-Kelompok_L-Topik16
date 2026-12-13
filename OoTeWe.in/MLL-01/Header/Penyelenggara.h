@@ -26,15 +26,15 @@ struct ListParent {
     adrParent first;
 };
 
-void createListParent(ListParent &L);
-adrParent createElementParent(InfotypeParent x);
-void insertFirstParent(ListParent &L, adrParent P);
-void insertLastParent(ListParent &L, adrParent P);
-void insertAfterParent(ListParent &L, adrParent Prec, adrParent P);
-void deleteFirstParent(ListParent &L, adrParent &P);
-void deleteLastParent(ListParent &L, adrParent &P);
-void deleteAfterParent(ListParent &L, adrParent Prec, adrParent &P);
-adrParent searchParent(ListParent L, string id_penyelenggara);
-void printListParent(ListParent L);
+void createListParent(ListParent &L); //Redha Kaseem
+adrParent createElementParent(InfotypeParent x); //Muhammad Keiza Benjamin Andri Purnama
+void insertFirstParent(ListParent &L, adrParent P); //Redha Kaseem
+void insertLastParent(ListParent &L, adrParent P); //Muhammad Keiza Benjamin Andri Purnama
+void insertAfterParent(ListParent &L, adrParent Prec, adrParent P); //Redha Kaseem
+void deleteFirstParent(ListParent &L, adrParent &P); //Muhammad Keiza Benjamin Andri Purnama
+void deleteLastParent(ListParent &L, adrParent &P); //Redha Kaseem
+void deleteAfterParent(ListParent &L, adrParent Prec, adrParent &P); //Muhammad Keiza Benjamin Andri Purnama
+adrParent searchParent(ListParent L, string id_penyelenggara); //Redha Kaseem
+void printListParent(ListParent L); //Muhammad Keiza Benjamin Andri Purnama
 
 #endif // PENYELENGGARA_H_INCLUDED
