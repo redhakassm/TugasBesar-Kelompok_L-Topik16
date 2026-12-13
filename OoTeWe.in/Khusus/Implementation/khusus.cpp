@@ -1,5 +1,6 @@
 #include "../Header/khusus.h"
 
+//Redha Kaseem
 bool mendaftarOpenTrip(ListParent LP, adrBST &rootBST, string idPenyelenggara, string idPaket, string namaPeserta, int jmlPeserta) {
     adrParent P = searchParent(LP, idPenyelenggara);
     if (P == NULL) {
@@ -39,6 +40,7 @@ bool mendaftarOpenTrip(ListParent LP, adrBST &rootBST, string idPenyelenggara, s
     return true;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void hitungPendapatanPenyelenggara(adrBST root, string idPenyelenggara, double &total) {
     if (root != NULL) {
         hitungPendapatanPenyelenggara(root->left, idPenyelenggara, total);
@@ -49,6 +51,7 @@ void hitungPendapatanPenyelenggara(adrBST root, string idPenyelenggara, double &
     }
 }
 
+//Redha Kaseem
 void tampilkanPenyelenggaraPendapatanTertinggi(ListParent LP, adrBST rootBST) {
     adrParent P = LP.first;
     adrParent maxP = NULL;
@@ -75,6 +78,7 @@ void tampilkanPenyelenggaraPendapatanTertinggi(ListParent LP, adrBST rootBST) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void hitungTotalTransaksi(adrBST root, double &total) {
     if (root != NULL) {
         hitungTotalTransaksi(root->left, total);
@@ -83,6 +87,7 @@ void hitungTotalTransaksi(adrBST root, double &total) {
     }
 }
 
+//Redha Kaseem
 void tampilkanTotalPendapatanAplikasi(adrBST rootBST) {
     double totalGross = 0;
     hitungTotalTransaksi(rootBST, totalGross);
