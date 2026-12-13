@@ -19,15 +19,15 @@ struct NodeRelasi {
     adrRelasi next;
 };
 
-void createListRelasi(adrParent P);
-adrRelasi createElementRelasi(InfotypeRelasi x, adrChild C);
-void insertFirstRelasi(adrParent P, adrRelasi R);
-void insertLastRelasi(adrParent P, adrRelasi R);
-void insertAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi R);
-void deleteFirstRelasi(adrParent P, adrRelasi &R);
-void deleteLastRelasi(adrParent P, adrRelasi &R);
-void deleteAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi &R);
-adrRelasi searchRelasi(ListParent L, string id_paket, adrParent &parentOut);
-void printListRelasiAll(ListParent L);
+void createListRelasi(adrParent P); //Redha Kaseem
+adrRelasi createElementRelasi(InfotypeRelasi x, adrChild C); //Muhammad Keiza Benjamin Andri Purnama
+void insertFirstRelasi(adrParent P, adrRelasi R); //Redha Kaseem
+void insertLastRelasi(adrParent P, adrRelasi R); //Muhammad Keiza Benjamin Andri Purnama
+void insertAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi R); //Redha Kaseem
+void deleteFirstRelasi(adrParent P, adrRelasi &R); //Muhammad Keiza Benjamin Andri Purnama
+void deleteLastRelasi(adrParent P, adrRelasi &R); //Redha Kaseem
+void deleteAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi &R);//Muhammad Keiza Benjamin Andri Purnama
+adrRelasi searchRelasi(ListParent L, string id_paket, adrParent &parentOut); //Redha Kaseem
+void printListRelasiAll(ListParent L);//Muhammad Keiza Benjamin Andri Purnama
 
 #endif // PAKET_H_INCLUDED
