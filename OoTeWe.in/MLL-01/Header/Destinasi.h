@@ -24,15 +24,15 @@ struct ListChild {
     adrChild first;
 };
 
-void createListChild(ListChild &L);
-adrChild createElementChild(InfotypeChild x);
-void insertFirstChild(ListChild &L, adrChild C);
-void insertLastChild(ListChild &L, adrChild C);
-void insertAfterChild(ListChild &L, adrChild Prec, adrChild C);
-void deleteFirstChild(ListChild &L, adrChild &C);
-void deleteLastChild(ListChild &L, adrChild &C);
-void deleteAfterChild(ListChild &L, adrChild Prec, adrChild &C);
-adrChild searchChild(ListChild L, string id_destinasi);
-void printListChild(ListChild L);
+void createListChild(ListChild &L); //Redha Kaseem
+adrChild createElementChild(InfotypeChild x); //Muhammad Keiza Benjamin Andri Purnama
+void insertFirstChild(ListChild &L, adrChild C); //Redha Kaseem
+void insertLastChild(ListChild &L, adrChild C); //Muhammad Keiza Benjamin Andri Purnama
+void insertAfterChild(ListChild &L, adrChild Prec, adrChild C); //Redha Kaseem
+void deleteFirstChild(ListChild &L, adrChild &C); //Muhammad Keiza Benjamin Andri Purnama
+void deleteLastChild(ListChild &L, adrChild &C); //Redha Kaseem
+void deleteAfterChild(ListChild &L, adrChild Prec, adrChild &C); //Muhammad Keiza Benjamin Andri Purnama
+adrChild searchChild(ListChild L, string id_destinasi); //Redha Kaseem
+void printListChild(ListChild L); //Muhammad Keiza Benjamin Andri Purnama
 
 #endif // DESTINASI_H_INCLUDED
