@@ -1,5 +1,6 @@
 #include "../../Header/Paket.h"
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrRelasi createElementRelasi(InfotypeRelasi x, adrChild C) {
     adrRelasi R = new NodeRelasi;
     R -> info = x;
@@ -8,6 +9,7 @@ adrRelasi createElementRelasi(InfotypeRelasi x, adrChild C) {
     return R;
 }
 
+//Redha Kaseem
 void insertFirstRelasi(adrParent P, adrRelasi R) {
     if (P != NULL) {
         R -> next = P -> firstRelasi;
@@ -15,6 +17,7 @@ void insertFirstRelasi(adrParent P, adrRelasi R) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void insertLastRelasi(adrParent P, adrRelasi R) {
     if (P != NULL) {
         if (P -> firstRelasi == NULL) {
@@ -29,6 +32,7 @@ void insertLastRelasi(adrParent P, adrRelasi R) {
     }
 }
 
+//Redha Kaseem
 void insertAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi R) {
     if (Prec != NULL) {
         R -> next = Prec -> next;
@@ -36,6 +40,7 @@ void insertAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi R) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteFirstRelasi(adrParent P, adrRelasi &R) {
     if (P != NULL && P -> firstRelasi != NULL) {
         R = P -> firstRelasi;
@@ -46,6 +51,7 @@ void deleteFirstRelasi(adrParent P, adrRelasi &R) {
     }
 }
 
+//Redha Kaseem
 void deleteLastRelasi(adrParent P, adrRelasi &R) {
     if (P == NULL || P -> firstRelasi == NULL) {
         R = NULL;
@@ -62,6 +68,7 @@ void deleteLastRelasi(adrParent P, adrRelasi &R) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi &R) {
     if (Prec != NULL && Prec -> next != NULL) {
         R = Prec -> next;
@@ -72,6 +79,7 @@ void deleteAfterRelasi(adrParent P, adrRelasi Prec, adrRelasi &R) {
     }
 }
 
+//Redha Kaseem
 adrRelasi searchRelasi(ListParent L, string id_paket, adrParent &parentOut) {
     adrParent P = L.first;
     while (P != NULL) {
@@ -89,6 +97,7 @@ adrRelasi searchRelasi(ListParent L, string id_paket, adrParent &parentOut) {
     return NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void printListRelasiAll(ListParent L) {
     adrParent P = L.first;
     cout << "=== DAFTAR PAKET OPEN TRIP (RELASI MLL) ===" << endl;
