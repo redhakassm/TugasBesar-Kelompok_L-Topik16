@@ -6,8 +6,8 @@
 #include "../../MLL-01/Header/Paket.h"
 #include "../../BST/Header/pendaftaranBST.h"
 
-void tampilkanPaketPesertaTerbanyak(adrBST rootBST);
-void tampilkanPenyelenggaraTermurah(ListParent LP, string idDestinasi);
-void tampilkanRiwayatPeserta(adrBST rootBST, string namaPeserta);
+void tampilkanPaketPesertaTerbanyak(adrBST rootBST); //Redha Kaseem
+void tampilkanPenyelenggaraTermurah(ListParent LP, string idDestinasi); //Muhammad Keiza Benjamin Andri Purnama
+void tampilkanRiwayatPeserta(adrBST rootBST, string namaPeserta); //Redha Kaseem
 
 #endif // BONUS_H_INCLUDED
