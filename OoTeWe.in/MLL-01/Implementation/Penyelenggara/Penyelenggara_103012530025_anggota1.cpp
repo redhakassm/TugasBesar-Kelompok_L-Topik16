@@ -1,9 +1,11 @@
 #include "../../Header/Penyelenggara.h"
 
+//Redha Kaseem
 void createListParent(ListParent &L) {
     L.first = NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrParent createElementParent(InfotypeParent x) {
     adrParent P = new NodeParent;
     P -> info = x;
@@ -12,6 +14,7 @@ adrParent createElementParent(InfotypeParent x) {
     return P;
 }
 
+//Redha Kaseem
 void insertFirstParent(ListParent &L, adrParent P) {
     if (L.first == NULL) {
         L.first = P;
@@ -21,6 +24,7 @@ void insertFirstParent(ListParent &L, adrParent P) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void insertLastParent(ListParent &L, adrParent P) {
     if (L.first == NULL) {
         L.first = P;
@@ -33,6 +37,7 @@ void insertLastParent(ListParent &L, adrParent P) {
     }
 }
 
+//Redha Kaseem
 void insertAfterParent(ListParent &L, adrParent Prec, adrParent P) {
     if (Prec != NULL) {
         P -> next = Prec -> next;
@@ -40,6 +45,7 @@ void insertAfterParent(ListParent &L, adrParent Prec, adrParent P) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteFirstParent(ListParent &L, adrParent &P) {
     if (L.first != NULL) {
         P = L.first;
@@ -50,6 +56,7 @@ void deleteFirstParent(ListParent &L, adrParent &P) {
     }
 }
 
+//Redha Kaseem
 void deleteLastParent(ListParent &L, adrParent &P) {
     if (L.first == NULL) {
         P = NULL;
@@ -66,6 +73,7 @@ void deleteLastParent(ListParent &L, adrParent &P) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void deleteAfterParent(ListParent &L, adrParent Prec, adrParent &P) {
     if (Prec != NULL && Prec -> next != NULL) {
         P = Prec -> next;
@@ -76,6 +84,7 @@ void deleteAfterParent(ListParent &L, adrParent Prec, adrParent &P) {
     }
 }
 
+//Redha Kaseem
 adrParent searchParent(ListParent L, string id_penyelenggara) {
     adrParent P = L.first;
     while (P != NULL) {
@@ -87,6 +96,7 @@ adrParent searchParent(ListParent L, string id_penyelenggara) {
     return NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void printListParent(ListParent L) {
     adrParent P = L.first;
     cout << "=== DAFTAR PENYELENGGARA (PARENT) ===" << endl;
