@@ -1,9 +1,11 @@
 #include "../Header/pendaftaranBST.h"
 
+//Redha Kaseem
 void createTree(adrBST &root) {
     root = NULL;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrBST createElementBST(InfotypeBST x) {
     adrBST P = new NodeBST;
     P->info = x;
@@ -12,6 +14,7 @@ adrBST createElementBST(InfotypeBST x) {
     return P;
 }
 
+//Redha Kaseem
 void insertBST(adrBST &root, adrBST P) {
     if (root == NULL) {
         root = P;
@@ -22,6 +25,7 @@ void insertBST(adrBST &root, adrBST P) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrBST searchBST(adrBST root, int jumlah_peserta) {
     if (root == NULL || root->info.jumlah_peserta == jumlah_peserta) {
         return root;
@@ -32,6 +36,7 @@ adrBST searchBST(adrBST root, int jumlah_peserta) {
     return searchBST(root->right, jumlah_peserta);
 }
 
+//Redha Kaseem
 adrBST findMinBST(adrBST root) {
     if (root == NULL) return NULL;
     while (root->left != NULL) {
@@ -40,6 +45,7 @@ adrBST findMinBST(adrBST root) {
     return root;
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 adrBST findMaxBST(adrBST root) {
     if (root == NULL) return NULL;
     while (root->right != NULL) {
@@ -48,6 +54,7 @@ adrBST findMaxBST(adrBST root) {
     return root;
 }
 
+//Redha Kaseem
 void deleteBST(adrBST &root, int jumlah_peserta) {
     if (root == NULL) return;
 
@@ -74,6 +81,7 @@ void deleteBST(adrBST &root, int jumlah_peserta) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void inOrder(adrBST root) {
     if (root != NULL) {
         inOrder(root->left);
@@ -85,6 +93,7 @@ void inOrder(adrBST root) {
     }
 }
 
+//Redha Kaseem
 void preOrder(adrBST root) {
     if (root != NULL) {
         cout << "  - [" << root->info.jumlah_peserta << " orang] Peserta: " << root->info.nama_peserta
@@ -94,6 +103,7 @@ void preOrder(adrBST root) {
     }
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 void postOrder(adrBST root) {
     if (root != NULL) {
         postOrder(root->left);
@@ -103,11 +113,13 @@ void postOrder(adrBST root) {
     }
 }
 
+//Redha Kaseem
 int countNodes(adrBST root) {
     if (root == NULL) return 0;
     return 1 + countNodes(root->left) + countNodes(root->right);
 }
 
+//Muhammad Keiza Benjamin Andri Purnama
 int getTreeHeight(adrBST root) {
     if (root == NULL) return 0;
     return 1 + max(getTreeHeight(root->left), getTreeHeight(root->right));
