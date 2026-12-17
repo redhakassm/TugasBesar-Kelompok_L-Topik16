@@ -52,7 +52,7 @@ void searchRiwayatHelper(adrBST root, string namaPeserta, bool &found) {
         searchRiwayatHelper(root->left, namaPeserta, found);
         if (root->info.nama_peserta == namaPeserta) {
             found = true;
-            cout << "  └─ Paket: " << root->info.id_paket
+            cout << "  -> Paket: " << root->info.id_paket
                  << " | Jumlah Peserta: " << root->info.jumlah_peserta
                  << " | Total: Rp " << root->info.total_biaya
                  << " | Status: " << root->info.status_pembayaran << endl;

@@ -41,7 +41,7 @@ bool mendaftarOpenTrip(ListParent LP, adrBST &rootBST, string idPenyelenggara, s
 }
 
 //Muhammad Keiza Benjamin Andri Purnama
-void hitungPendapatanPenyelenggara(adrBST root, string idPenyelenggara, double &total) {
+void hitungPendapatanPenyelenggara(adrBST root, string idPenyelenggara, long long &total) {
     if (root != NULL) {
         hitungPendapatanPenyelenggara(root->left, idPenyelenggara, total);
         if (root->info.id_penyelenggara == idPenyelenggara) {
@@ -55,10 +55,10 @@ void hitungPendapatanPenyelenggara(adrBST root, string idPenyelenggara, double &
 void tampilkanPenyelenggaraPendapatanTertinggi(ListParent LP, adrBST rootBST) {
     adrParent P = LP.first;
     adrParent maxP = NULL;
-    double maxIncome = -1;
+    long long maxIncome = -1;
 
     while (P != NULL) {
-        double currentIncome = 0;
+        long long currentIncome = 0;
         hitungPendapatanPenyelenggara(rootBST, P->info.id_penyelenggara, currentIncome);
 
         if (currentIncome > maxIncome) {
@@ -79,7 +79,7 @@ void tampilkanPenyelenggaraPendapatanTertinggi(ListParent LP, adrBST rootBST) {
 }
 
 //Muhammad Keiza Benjamin Andri Purnama
-void hitungTotalTransaksi(adrBST root, double &total) {
+void hitungTotalTransaksi(adrBST root, long long &total) {
     if (root != NULL) {
         hitungTotalTransaksi(root->left, total);
         total += root->info.total_biaya;
@@ -89,10 +89,10 @@ void hitungTotalTransaksi(adrBST root, double &total) {
 
 //Redha Kaseem
 void tampilkanTotalPendapatanAplikasi(adrBST rootBST) {
-    double totalGross = 0;
+    long long totalGross = 0;
     hitungTotalTransaksi(rootBST, totalGross);
-    double potongan = totalGross * 0.05;
-    double nettoApp = potongan;
+    long long potongan = totalGross * 0.05;
+    long long nettoApp = potongan;
 
     cout << "=== TOTAL PENDAPATAN APLIKASI OoTeWe.in ===" << endl;
     cout << "Total Omset Bruto Perjalanan : Rp " << totalGross << endl;

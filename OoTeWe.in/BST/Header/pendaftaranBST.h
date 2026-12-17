@@ -13,7 +13,7 @@ struct InfotypeBST {
     string id_penyelenggara;
     string id_destinasi;
     string id_paket;
-    double total_biaya;
+    long long total_biaya;
     string status_pembayaran;
 };
 

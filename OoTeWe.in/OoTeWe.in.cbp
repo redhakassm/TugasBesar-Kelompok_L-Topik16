@@ -34,7 +34,6 @@
 		</Compiler>
 		<Unit filename="BST/Header/pendaftaranBST.h" />
 		<Unit filename="BST/Implementation/pendaftaranBST_103012530025_anggota1.cpp" />
-		<Unit filename="BST/Implementation/pendaftaranBST_103012530078_anggota2.cpp" />
 		<Unit filename="Bonus/Header/bonus.h" />
 		<Unit filename="Bonus/Implementation/bonus.cpp" />
 		<Unit filename="Khusus/Header/khusus.h" />
@@ -43,11 +42,8 @@
 		<Unit filename="MLL-01/Header/Paket.h" />
 		<Unit filename="MLL-01/Header/Penyelenggara.h" />
 		<Unit filename="MLL-01/Implementation/Destinasi/Destinasi_103012530025_anggota1.cpp" />
-		<Unit filename="MLL-01/Implementation/Destinasi/Destinasi_103012530078_anggota2.cpp" />
 		<Unit filename="MLL-01/Implementation/Paket/Paket_103012530025_anggota1.cpp" />
-		<Unit filename="MLL-01/Implementation/Paket/Paket_103012530078_anggota2.cpp" />
 		<Unit filename="MLL-01/Implementation/Penyelenggara/Penyelenggara_103012530025_anggota1.cpp" />
-		<Unit filename="MLL-01/Implementation/Penyelenggara/Penyelenggara_103012530078_anggota2.cpp" />
 		<Unit filename="dummy.cpp" />
 		<Unit filename="dummy.h" />
 		<Unit filename="interface.cpp" />

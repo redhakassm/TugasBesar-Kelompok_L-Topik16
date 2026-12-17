@@ -1,6 +1,5 @@
 #ifndef PAKET_H_INCLUDED
 #define PAKET_H_INCLUDED
-
 #include "penyelenggara.h"
 #include "destinasi.h"
 
@@ -8,7 +7,7 @@ struct InfotypeRelasi {
     string id_paket;
     string nama_paket;
     string tanggal_keberangkatan;
-    double biaya_perjalanan;
+    long long biaya_perjalanan;
     int kuota;
     string status_paket;
 };
